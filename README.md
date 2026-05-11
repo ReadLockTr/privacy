@@ -1,0 +1,2 @@
+# privacy
+ReadLock Gizlilik Politikası
